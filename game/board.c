@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "choice.c"
 void displayboard()
 {
     int board[3][3] = {
@@ -17,4 +18,6 @@ void displayboard()
         if (i < 2)
             printf("---|---|---\n");
     }
+
+    choice();
 }

@@ -70,8 +70,6 @@ clang main.c -o main
 ./main
 ```
 
-**Windows:**
-
 _Note: Compilation commands may need adjustment depending on the source files and project structure._
 
 ## 🎯 Learning Objectives

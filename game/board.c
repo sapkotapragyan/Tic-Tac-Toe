@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "choice.c"
+#include "choosebox.c"
 
 char board[3][3] = {
     {'1', '2', '3'},

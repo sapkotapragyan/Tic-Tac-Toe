@@ -179,5 +179,5 @@ void choice()
         }
         i++;
         printf("\n");
-    } while (i < 4);
+    } while (i <= 4);
 }

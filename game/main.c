@@ -1,5 +1,5 @@
 #include "board.c"
-int main(void)
+int main()
 {
     displayboard();
 

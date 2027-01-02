@@ -27,7 +27,7 @@ char playboard[3][3] = {
     {' ', ' ', ' '},
     {' ', ' ', ' '}};
 
-char printboard()
+void printboard(void)
 {
     for (int i = 0; i < 3; i++)
     {

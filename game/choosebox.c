@@ -1,6 +1,6 @@
 #include <stdio.h>
-extern char board[3][3];
 extern char playboard[3][3];
+void printboard(void);
 
 void choice()
 {
@@ -93,7 +93,15 @@ void choice()
             printf("Invalid position. Please enter a number between 1 and 9.\n");
             break;
         }
+        // display the board after user O's move
 
+        if (i == 4)
+        {
+            break;
+        }
+
+        // display the board after user X's move
+        printboard();
         printf("\n");
 
         printf("Enter a position (1-9) for user X: ");
@@ -178,6 +186,8 @@ void choice()
             break;
         }
         i++;
+        // display the board after user X's move
+        printboard();
         printf("\n");
-    } while (i <= 4);
+    } while (i < 5);
 }

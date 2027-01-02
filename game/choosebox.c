@@ -1,6 +1,6 @@
 #include <stdio.h>
 extern char playboard[3][3];
-void printboard(void);
+extern void printboard(void);
 
 void choice()
 {

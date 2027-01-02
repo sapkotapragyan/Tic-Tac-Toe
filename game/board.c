@@ -44,7 +44,7 @@ void printboard(void)
 
 void displayboard()
 {
-    printf("Read the index number\n\n");
+    printf("\n\nRead the Index\n\n");
     readboard();
     choice();
     printf("\n");

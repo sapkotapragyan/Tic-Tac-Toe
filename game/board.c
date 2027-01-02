@@ -1,4 +1,3 @@
-#include <stdio.h>
 #include "choosebox.c"
 
 char board[3][3] = {

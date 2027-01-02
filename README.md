@@ -84,12 +84,15 @@ Through this project, I aim to understand and practise:
 - Header files and multi-file compilation
 - Memory management and safe programming practices
 
+## 📈 Progress
+
+- [x] Complete the basic game logic.
+- [x] Implement Human vs Human gameplay.
+- [x] Improve input validation and error handling.
+- [x] Organize the code into separate modules.
+
 ## 🗺️ Future Improvements
 
-- [ ] Complete the basic game logic.
-- [ ] Implement Human vs Human gameplay.
-- [ ] Improve input validation and error handling.
-- [ ] Organize the code into separate modules.
 - [ ] Implement Human vs Computer gameplay.
 - [ ] Develop an AI opponent.
 - [ ] Add a Makefile for easier compilation.

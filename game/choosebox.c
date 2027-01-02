@@ -20,7 +20,12 @@ void choice()
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            else if (position_O <= 9 && position_O >= 1)
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
             {
                 playboard[0][0] = 'O';
                 break;
@@ -31,64 +36,137 @@ void choice()
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[0][1] = 'O';
-            break;
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[0][1] = 'O';
+                break;
+            }
         case 3:
             if (playboard[0][2] == 'X' || playboard[0][2] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[0][2] = 'O';
-            break;
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[0][2] = 'O';
+                break;
+            }
         case 4:
             if (playboard[1][0] == 'X' || playboard[1][0] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[1][0] = 'O';
-            break;
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[1][0] = 'O';
+                break;
+            }
         case 5:
             if (playboard[1][1] == 'X' || playboard[1][1] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[1][1] = 'O';
-            break;
+
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[1][1] = 'O';
+                break;
+            }
+
         case 6:
             if (playboard[1][2] == 'X' || playboard[1][2] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[1][2] = 'O';
-            break;
+
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[1][2] = 'O';
+                break;
+            }
+
         case 7:
             if (playboard[2][0] == 'X' || playboard[2][0] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[2][0] = 'O';
-            break;
+
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[2][0] = 'O';
+                break;
+            }
+
         case 8:
             if (playboard[2][1] == 'X' || playboard[2][1] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[2][1] = 'O';
-            break;
+
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[2][1] = 'O';
+                break;
+            }
+
         case 9:
             if (playboard[2][2] == 'X' || playboard[2][2] == 'O')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
-            playboard[2][2] = 'O';
-            break;
+
+            else if ((position_O <= 0) && (position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+            else
+            {
+                playboard[2][2] = 'O';
+                break;
+            }
         default:
             printf("Invalid position. Please enter a number between 1 and 9.\n");
             break;
@@ -115,6 +193,12 @@ void choice()
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[0][0] = 'X';
             break;
         case 2:
@@ -123,62 +207,125 @@ void choice()
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[0][1] = 'X';
             break;
+
         case 3:
             if (playboard[0][2] == 'O' || playboard[0][2] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[0][2] = 'X';
             break;
+
         case 4:
             if (playboard[1][0] == 'O' || playboard[1][0] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[1][0] = 'X';
             break;
+
         case 5:
             if (playboard[1][1] == 'O' || playboard[1][1] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[1][1] = 'X';
             break;
+
         case 6:
             if (playboard[1][2] == 'O' || playboard[1][2] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[1][2] = 'X';
             break;
+
         case 7:
             if (playboard[2][0] == 'O' || playboard[2][0] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[2][0] = 'X';
             break;
+
         case 8:
             if (playboard[2][1] == 'O' || playboard[2][1] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[2][1] = 'X';
             break;
+
         case 9:
             if (playboard[2][2] == 'O' || playboard[2][2] == 'X')
             {
                 printf("Position already taken. Please choose another position.\n");
                 continue;
             }
+
+            else if ((position_O <= 0 && position_O > 9))
+            {
+                printf("Invalid position. Please enter a number between 1 and 9.\n");
+                continue;
+            }
+
             playboard[2][2] = 'X';
             break;
         default:

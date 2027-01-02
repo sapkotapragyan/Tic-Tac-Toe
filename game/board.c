@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "choosebox.c"
 
 char board[3][3] = {
@@ -44,7 +45,7 @@ void printboard(void)
 
 void displayboard()
 {
-    printf("\n\nRead the Index\n\n");
+    printf("Read the index number\n\n");
     readboard();
     choice();
     printf("\n");
